@@ -18,5 +18,6 @@ Make sure you have **Python 3.9+** installed.
 
 ### 1️⃣ Clone the Repository
 ```sh
-git clone https://github.com/yourusername/instrumental-extractor.git
+git clone https://github.com/back2zack/Instrumental_extractor.git
 cd instrumental-extractor
+```
